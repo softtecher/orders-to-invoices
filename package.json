@@ -1,0 +1,16 @@
+{
+  "name": "orders-to-invoices",
+  "version": "1.0.0",
+  "description": "Turn an orders CSV into ready-to-print invoices and a sales summary with one command. No dependencies.",
+  "type": "module",
+  "bin": { "orders-to-invoices": "src/cli.js" },
+  "main": "src/invoices.js",
+  "files": ["src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test", "sample": "node src/cli.js sample/orders.csv --settings sample/settings.json --out sample-output" },
+  "keywords": ["invoice", "csv", "automation", "orders", "cli"],
+  "homepage": "https://github.com/softtecher/orders-to-invoices",
+  "repository": { "type": "git", "url": "git+https://github.com/softtecher/orders-to-invoices.git" },
+  "author": "SoftTecher (https://softtecher.com)",
+  "license": "MIT"
+}
