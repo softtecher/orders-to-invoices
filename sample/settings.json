@@ -1,0 +1,13 @@
+{
+  "company": "Your Company",
+  "address": "1 Your Street\nYour City",
+  "email": "billing@example.com",
+  "currency": "USD",
+  "taxRate": 0.1,
+  "taxLabel": "Tax (10%)",
+  "prefix": "INV-",
+  "firstNumber": 101,
+  "dueDays": 14,
+  "color": "#dc300e",
+  "note": "Thank you for your order."
+}

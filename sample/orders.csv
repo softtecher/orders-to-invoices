@@ -1,0 +1,6 @@
+order,date,customer,email,address,item,quantity,price,paid
+1001,2026-12-01,Sample Bakery,orders@example.com,"12 Example Road, Riverside",Birthday cake,2,38.00,
+1001,2026-12-01,Sample Bakery,orders@example.com,"12 Example Road, Riverside","Cupcakes, box of 12",3,18.50,50.00
+1002,2026-12-03,Demo Dental,desk@example.com,"4 Test Street, Hillside",Fruit platter,1,64.00,70.40
+1003,2026-12-07,Example Events,hello@example.com,"88 Placeholder Avenue",Dessert table,1,420.00,
+1003,2026-12-07,Example Events,hello@example.com,"88 Placeholder Avenue","Cupcakes, box of 12",6,18.50,
